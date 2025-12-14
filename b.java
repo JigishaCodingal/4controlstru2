@@ -1,13 +1,12 @@
 import java.util.Scanner;
-class Main {
+class Main { 
     public static void main(String[] args) {
         Scanner scn = new Scanner(System.in);
         int day = scn.nextInt();
-
         switch (day) {
             case 1:
                 System.out.println("Monday");
-                break;
+          //      break;
             case 2:
                 System.out.println("Tuesday");
                 break;

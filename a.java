@@ -2,7 +2,7 @@ class Main {
     public static void main(String[] args) {
         boolean sunny = true;
         boolean hot = false;
-
+        boolean raining=false;
         if (sunny) {
 
             if (hot) {
